@@ -3,5 +3,8 @@
 databaseChangeLog:
   - include: { file: operations/001-schema.sql, relativeToChangelogFile: true }
   - include: { file: operations/002-orders.sql, relativeToChangelogFile: true }
+  - include: { file: operations/003-alerts.sql, relativeToChangelogFile: true }
+  - include: { file: operations/004-alert-bait-consumption.sql, relativeToChangelogFile: true }
+  - include: { file: operations/005-alert-structural-breach.sql, relativeToChangelogFile: true }
   - include: { file: operations/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: operations/901-seed-dev-orders.sql, relativeToChangelogFile: true }
