@@ -1,0 +1,7 @@
+# Migraciones del esquema "operations" (dueño: fumiga-plagas-operations-service, ADR-004). Los seeds (9xx-*) solo corren con --contexts=dev.
+# La carpeta operations/ conserva su nombre: Liquibase identifica cada changeset por su ruta, y así no se re-ejecuta en bases ya migradas.
+databaseChangeLog:
+  - include: { file: operations/001-schema.sql, relativeToChangelogFile: true }
+  - include: { file: operations/002-orders.sql, relativeToChangelogFile: true }
+  - include: { file: operations/900-seed-dev.sql, relativeToChangelogFile: true }
+  - include: { file: operations/901-seed-dev-orders.sql, relativeToChangelogFile: true }
