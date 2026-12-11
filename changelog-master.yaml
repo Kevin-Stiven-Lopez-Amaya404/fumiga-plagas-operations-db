@@ -7,5 +7,6 @@ databaseChangeLog:
   - include: { file: operations/004-alert-bait-consumption.sql, relativeToChangelogFile: true }
   - include: { file: operations/005-alert-structural-breach.sql, relativeToChangelogFile: true }
   - include: { file: operations/006-order-tracking.sql, relativeToChangelogFile: true }
+  - include: { file: operations/007-rating-signer-role.sql, relativeToChangelogFile: true }
   - include: { file: operations/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: operations/901-seed-dev-orders.sql, relativeToChangelogFile: true }
