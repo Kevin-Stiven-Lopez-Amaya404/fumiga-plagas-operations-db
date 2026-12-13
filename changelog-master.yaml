@@ -9,5 +9,6 @@ databaseChangeLog:
   - include: { file: operations/006-order-tracking.sql, relativeToChangelogFile: true }
   - include: { file: operations/007-rating-signer-role.sql, relativeToChangelogFile: true }
   - include: { file: operations/008-monthly-summary.sql, relativeToChangelogFile: true }
+  - include: { file: operations/009-public-survey.sql, relativeToChangelogFile: true }
   - include: { file: operations/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: operations/901-seed-dev-orders.sql, relativeToChangelogFile: true }
