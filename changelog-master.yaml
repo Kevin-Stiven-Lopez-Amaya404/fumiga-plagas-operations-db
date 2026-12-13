@@ -11,6 +11,7 @@ databaseChangeLog:
   - include: { file: operations/008-monthly-summary.sql, relativeToChangelogFile: true }
   - include: { file: operations/009-public-survey.sql, relativeToChangelogFile: true }
   - include: { file: operations/010-service-order-form.sql, relativeToChangelogFile: true }
+  - include: { file: operations/011-survey-aspects.sql, relativeToChangelogFile: true }
   - include: { file: operations/100-dcl-app-role.sql, relativeToChangelogFile: true }
   - include: { file: operations/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: operations/901-seed-dev-orders.sql, relativeToChangelogFile: true }
